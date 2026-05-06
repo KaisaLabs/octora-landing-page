@@ -11,12 +11,12 @@ const features: { icon: LucideIcon; title: string; desc: string }[] = [
   {
     icon: Route,
     title: "Private execution route",
-    desc: "Vanish + MagicBlock relay your intent before it reaches Meteora.",
+    desc: "The Octora Private Executor relays your intent before it reaches Meteora.",
   },
   {
     icon: Layers3,
-    title: "DLMM & DAMM pools",
-    desc: "Full access to Meteora's liquidity primitives with Meteora-style strategy setup.",
+    title: "DLMM pools",
+    desc: "Full access to Meteora's DLMM liquidity with Meteora-style strategy setup.",
   },
   {
     icon: Zap,

@@ -1,5 +1,5 @@
 import { ScrollReveal } from "./ScrollReveal";
-import { Wallet, Shuffle, Ghost, Droplets } from "lucide-react";
+import { Wallet, Cpu, Droplets } from "lucide-react";
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
 
@@ -14,14 +14,9 @@ const steps: {
     icon: <Wallet className="h-6 w-6 text-emerald-400" />,
   },
   {
-    label: "Octora Mixer",
-    sub: "ZK proof + relay",
-    icon: <Shuffle className="h-6 w-6 text-emerald-400" />,
-  },
-  {
-    label: "Stealth Address",
-    sub: "Unlinkable session",
-    icon: <Ghost className="h-6 w-6 text-emerald-400" />,
+    label: "Octora Execution Layer",
+    sub: "Private relay + session keys",
+    icon: <Cpu className="h-6 w-6 text-emerald-400" />,
   },
   {
     label: "Meteora Pool",
@@ -74,8 +69,8 @@ export function HowItWorks() {
               <span className="text-emerald-400">leaving a trace</span>.
             </h2>
             <p className="mt-5 max-w-sm text-base leading-7 text-emerald-100/40">
-              Your deposit is routed through a ZK mixer and a stealth address so
-              the Meteora pool never sees your origin wallet.
+              Your deposit is routed through the Octora Execution Layer so the
+              Meteora pool never sees your origin wallet.
             </p>
           </ScrollReveal>
 
